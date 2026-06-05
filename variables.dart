@@ -8,6 +8,8 @@
   print(edad);
 }*/
 
+import 'lib/print_utils.dart';
+
 void main() {
   int edad = 10;
   double temperatura = 18.5;
@@ -16,10 +18,10 @@ void main() {
   String? cualquierCosa;
   var fecha = DateTime.now();
   // cualquierCosa = 'Texto cualquiera';
-  print('edad: $edad');
-  print('temperatura: $temperatura');
-  print('nombre: $nombre');
-  print('estado: $estado');
-  print('cualquierCosa: $cualquierCosa');
-  print('fecha: $fecha');
+  printLabeled('edad', edad);
+  printLabeled('temperatura', temperatura);
+  printLabeled('nombre', nombre);
+  printLabeled('estado', estado);
+  printLabeled('cualquierCosa', cualquierCosa);
+  printLabeled('fecha', fecha);
 }

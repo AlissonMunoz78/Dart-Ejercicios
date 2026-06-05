@@ -1,9 +1,11 @@
+import 'lib/print_utils.dart';
+
 void main() {
 
   final List<String> nombres = ['Ana', 'Pedro', 'Juan'];
 
   nombres.forEach((String nombre) {
-    print('Hola ${nombre}');
+    saludar(nombre);
   });
 
   List<int> numeros = [1, 2, 3, 4, 5];
