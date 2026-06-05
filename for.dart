@@ -5,9 +5,14 @@
 }*/
 
 void main() {
-  List names = ['Maria', 'Joaquin', 'Luisa'];
+  List<String> names = ['Maria', 'Joaquin', 'Luisa'];
 
-  for (int i = 0; i <= names.length - 1; i++) {
+  if (names.isEmpty) {
+    print('La lista de nombres está vacía.');
+    return;
+  }
+
+  for (int i = 0; i < names.length; i++) {
     print('Hola ${names[i]} 🎉');
   }
 }
