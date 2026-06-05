@@ -10,7 +10,15 @@ void main() {
   print(usuario);
   print(dias[1]);
   print(usuario['apellido']);
-  print((usuario['direccion'] as Map)['calle']);
+
+  // Acceso seguro a mapas anidados en lugar de un cast inseguro (as Map)
+  // que lanzaría TypeError sin contexto si el valor es null.
+  final direccion = usuario['direccion'];
+  if (direccion is Map) {
+    print(direccion['calle']);
+  } else {
+    print('Error: "direccion" no es un Map o no existe.');
+  }
 
   var libro = <String, String>{};
   libro['titulo'] = '11/22/63';
