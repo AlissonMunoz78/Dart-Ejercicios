@@ -6,25 +6,11 @@
   print(saludo);
 }*/
 
+import 'lib/math_utils.dart';
+
 void main() {
-  int suma() {
-    int a = 10;
-    int b = 5; 
-    return a + b;
-  }
-  int resultado = suma();
+  int resultado = sumar(10, 5);
   print(resultado);
-
-
-
-  int sumar(int a, int b) {
-    // int a = 10;
-    // int b = 5;
-    int resultado = a + b;
-    print(resultado);
-    return resultado;
-  }
-
 
   int suma1 = sumar(10, 3);
   int suma2 = sumar(10, 4);

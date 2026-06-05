@@ -1,8 +1,5 @@
-void main() {
-  int i = 99;
+import 'lib/loop_utils.dart';
 
-  while (i <= 100) {
-    print(i);
-    i++;
-  }
+void main() {
+  printRange(99, 100);
 }

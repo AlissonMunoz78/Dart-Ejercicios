@@ -1,3 +1,5 @@
+import 'lib/print_utils.dart';
+
 void main() {
   int numero = 10;
   List<int> numeros = [1, 2, 3, 4, 5];
@@ -10,8 +12,8 @@ void main() {
   //print(nombres.length);
   print(nombres);
   print(nombres.contains('Lorrainer'));
-  print('numero: $numero');
-  print('numeros: $numeros');
-  print('dia: $dia');
-  print('diaSemana: $diaSemana');
+  printLabeled('numero', numero);
+  printLabeled('numeros', numeros);
+  printLabeled('dia', dia);
+  printLabeled('diaSemana', diaSemana);
 }
